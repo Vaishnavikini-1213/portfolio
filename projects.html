@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Projects — Vaishnavi Kini</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lav:#dcd6f7; --mint:#e8fff4; --pink:#ffe3ed; --text:#4a3f73;
+}
+body{margin:0;font-family:Poppins;background:var(--mint);} 
+header{padding:30px 8%; background:var(--lav); border-bottom-left-radius:20px; border-bottom-right-radius:20px; box-shadow:0 4px 20px rgba(0,0,0,0.1);} 
+header h1{margin:0;color:var(--text);} 
+nav a{text-decoration:none;color:var(--text);margin-right:18px;font-weight:600;} 
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;padding:40px 8%;} 
+.card{background:white;border-radius:18px;padding:16px;box-shadow:0 6px 20px rgba(0,0,0,0.08);} 
+.card img{width:100%;border-radius:14px;} 
+.card h3{margin:10px 0;color:var(--text);} 
+.btn-demo{display:inline-block;margin-top:8px;background:linear-gradient(90deg,#ffd6e0,#ffe9f5);padding:8px 16px;border-radius:40px;font-weight:700;font-size:13px;color:#5a3b56;text-decoration:none;box-shadow:0 4px 10px rgba(255,182,193,0.4);transition:.3s}
+.btn-demo:hover{transform:translateY(-3px);box-shadow:0 7px 16px rgba(255,182,193,0.55);} 
+</style>
+</head>
+<body>
+<header>
+  <h1>My Projects</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="grid">
+  <div class="card">
+    <img src="images/memeboard.jpg" alt="Meme Board App" />
+    <h3>Meme Board App</h3>
+    <p>Flutter + Firebase meme sharing platform.</p>
+    <a class="btn-demo" href="#">Live Demo</a>
+  </div>
+
+  <div class="card">
+    <img src="images/voting.jpg" alt="Voting System" />
+    <h3>Voting System</h3>
+    <p>MERN stack secure online voting portal.</p>
+    <a class="btn-demo" href="#">Live Demo</a>
+  </div>
+
+  <div class="card">
+    <img src="images/expensetracker.jpg" alt="Expense Tracker" />
+    <h3>Expense Tracker App</h3>
+    <p>Flutter + SQLite personal finance tracker.</p>
+    <a class="btn-demo" href="#">Live Demo</a>
+  </div>
+
+  <div class="card">
+    <img src="images/mindease.jpg" alt="MindEase" />
+    <h3>MindEase – AI Emotion App</h3>
+    <p>AI model reads emotions like happy, sad, angry etc.</p>
+    <a class="btn-demo" href="#">Live Demo</a>
+  </div>
+</section>
+
+</body>
+</html>

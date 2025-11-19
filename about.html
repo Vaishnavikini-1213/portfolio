@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>About — Vaishnavi Kini</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lav1:#f3ecff;
+  --lav2:#e4d8ff;
+  --lav3:#d0c0ff;
+  --text:#4d3a73;
+  --card-bg:rgba(255,255,255,0.55);
+  --blur:20px;
+}
+body{margin:0;font-family:Poppins;background:var(--lav1);} 
+header{
+  padding:34px 8%;
+  background:linear-gradient(135deg,var(--lav2),var(--lav3));
+  border-bottom-left-radius:24px;
+  border-bottom-right-radius:24px;
+  color:white;
+  box-shadow:0 4px 24px rgba(0,0,0,0.12);
+}
+header h1{margin:0;font-size:32px;font-weight:700;} 
+nav a{text-decoration:none;color:white;margin-right:18px;font-weight:600;} 
+.container{padding:60px 8%;max-width:1050px;margin:auto;} 
+.card{
+  background:var(--card-bg);
+  padding:30px;
+  border-radius:20px;
+  backdrop-filter:blur(var(--blur));
+  -webkit-backdrop-filter:blur(var(--blur));
+  box-shadow:0 8px 24px rgba(0,0,0,0.10);
+  margin-bottom:30px;
+}
+.section-title{
+  color:var(--text);
+  font-size:24px;
+  font-weight:700;
+  margin-bottom:14px;
+}
+.list{margin-left:20px;color:var(--text);} 
+.list li{margin-bottom:8px;} 
+.profile-img{
+  width:180px;height:180px;border-radius:50%;object-fit:cover;
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+  margin-bottom:20px;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>About Me</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="container">
+
+  <div class="card" style="text-align:center;">
+    <img src="images/me.jpg" alt="Vaishnavi" class="profile-img" />
+    <p style="color:var(--text);font-size:17px;max-width:700px;margin:auto;">
+      I am Vaishnavi Kini, an MCA student and aspiring Software Engineer passionate about building applications using Flutter, MERN Stack, and AI/ML. I enjoy solving real-world problems, creating user-friendly interfaces, and learning emerging technologies.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2 class="section-title">Technical Skills</h2>
+    <ul class="list">
+      <li>Flutter & Dart</li>
+      <li>MERN Stack (MongoDB, Express, React, Node.js)</li>
+      <li>Firebase Firestore</li>
+      <li>SQLite</li>
+      <li>Cloud Computing Basics</li>
+      <li>Data Science Fundamentals</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 class="section-title">Soft Skills</h2>
+    <ul class="list">
+      <li>Interpersonal & Team Collaboration</li>
+      <li>Communication</li>
+      <li>Problem Solving & Adaptability</li>
+      <li>Event Coordination & Organization</li>
+      <li>Peer Mentorship & Guidance</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 class="section-title">Achievements</h2>
+    <ul class="list">
+      <li>Service Award – Consistent support & volunteering</li>
+      <li>Organized 2 UG & 2 PU-level fests</li>
+      <li>Primary School Teacher (Volunteer)</li>
+      <li>Co-founder, Code Monk (Coding Club)</li>
+      <li>Event Host for cultural & academic programs</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 class="section-title">Certifications</h2>
+    <ul class="list">
+      <li>Full Stack Web Development – Great Learning</li>
+      <li>Flutter App Development – Coursera</li>
+      <li>Research Methodology – NMAMIT</li>
+      <li>Cloud Computing – NMAMIT</li>
+      <li>Data Science Bootcamp – GeeksForGeeks</li>
+    </ul>
+
+    <div style="margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;">
+      <div style="background:var(--card-bg);padding:15px;border-radius:15px;backdrop-filter:blur(15px);text-align:center;">
+        <img src="images/research.png" style="width:100%;border-radius:12px;object-fit:cover;" />
+        <p style="color:var(--text);font-weight:600;margin-top:10px;">Research Methodology Certificate</p>
+      </div>
+
+      <div style="background:var(--card-bg);padding:15px;border-radius:15px;backdrop-filter:blur(15px);text-align:center;">
+        <img src="images/flutter.png" style="width:100%;border-radius:12px;object-fit:cover;" />
+        <p style="color:var(--text);font-weight:600;margin-top:10px;">Flutter Certificate</p>
+      </div>
+
+      <div style="background:var(--card-bg);padding:15px;border-radius:15px;backdrop-filter:blur(15px);text-align:center;">
+        <img src="images/cloud.png" style="width:100%;border-radius:12px;object-fit:cover;" />
+        <p style="color:var(--text);font-weight:600;margin-top:10px;">Cloud Computing Certificate</p>
+      </div>
+
+      <div style="background:var(--card-bg);padding:15px;border-radius:15px;backdrop-filter:blur(15px);text-align:center;">
+        <img src="images/fullstack.png" style="width:100%;border-radius:12px;object-fit:cover;" />
+        <p style="color:var(--text);font-weight:600;margin-top:10px;">Full Stack Development Certificate</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 class="section-title">Education</h2>
+    <ul class="list">
+      <li><strong>MCA</strong> – NMAM Institute of Technology, Nitte</li>
+      <li><strong>BSc</strong> – Dr. N.S.A.M First Grade College, Nitte</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 class="section-title">Languages</h2>
+    <p style="color:var(--text);">English • Kannada • Hindi • Konkani (Mother Tongue)</p>
+  </div>
+
+</section>
+
+</body>
+</html>

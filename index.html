@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vaishnavi Kini — Home</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --accent1:#ffd6e0; 
+  --accent2:#e6f7f2; 
+  --primary:#6b5b95;
+}
+
+body{
+  margin:0;
+  font-family:Poppins;
+  background:var(--accent2);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 8%;
+  background:white;
+}
+
+nav a{
+  text-decoration:none;
+  color:var(--primary);
+  font-weight:600;
+  margin-left:16px;
+}
+
+.hero{
+  padding:80px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:40px;
+}
+
+/* Pastel Gradient Button */
+.btn-gradient{
+  display:inline-block;
+  padding:10px 20px;
+  border-radius:50px;
+  background:linear-gradient(90deg,#ffd6e0,#ffe9f5);
+  color:#5a3b56;
+  font-weight:700;
+  text-decoration:none;
+  box-shadow:0 4px 10px rgba(255,182,193,0.4);
+  transition:.3s;
+}
+
+.btn-gradient:hover{
+  transform:translateY(-3px);
+  box-shadow:0 6px 14px rgba(255,182,193,0.55);
+}
+
+.hero-img{
+  width:260px;
+  height:260px;
+  border-radius:50%;
+  object-fit:cover;
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div style="font-weight:700;color:var(--primary)">Vaishnavi Kini</div>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+
+  <div>
+    <h1 style="color:var(--primary)">Hi — I’m Vaishnavi</h1>
+    <p>Aspiring Software Engineer building apps with Flutter, MERN & AI/ML.</p>
+    <a href="projects.html" class="btn-gradient">View My Work</a>
+  </div>
+
+  <!-- Your Image Here -->
+  <img src="images/me.jpg" alt="Vaishnavi" class="hero-img" />
+
+</section>
+
+</body>
+</html>

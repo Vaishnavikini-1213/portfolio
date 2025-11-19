@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — Vaishnavi Kini</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lav1:#f1e9ff;
+  --lav2:#d9ccf7;
+  --lav3:#c7b4f2;
+  --text:#4d3a73;
+}
+body{margin:0;font-family:Poppins;background:var(--lav1);} 
+header{
+  padding:34px 8%;
+  background:linear-gradient(135deg,var(--lav2),var(--lav3));
+  border-bottom-left-radius:24px;
+  border-bottom-right-radius:24px;
+  color:white;
+  box-shadow:0 4px 24px rgba(0,0,0,0.12);
+}
+header h1{margin:0;font-size:32px;font-weight:700;} 
+nav a{text-decoration:none;color:white;margin-right:18px;font-weight:600;} 
+.container{padding:60px 8%;max-width:900px;margin:auto;} 
+.card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 8px 24px rgba(0,0,0,0.08);
+}
+.row{display:flex;flex-direction:column;gap:18px;font-size:16px;color:var(--text);} 
+.contact-item a{color:var(--text);font-weight:700;text-decoration:none;} 
+.icon{
+  display:inline-block;width:22px;height:22px;border-radius:50%;
+  background:var(--lav3);color:white;margin-right:10px;text-align:center;
+  line-height:22px;font-size:14px;font-weight:700;
+}
+.btn-gradient{
+  display:inline-block;margin-top:26px;padding:12px 24px;border-radius:40px;
+  font-weight:700;text-decoration:none;color:#4a3568;
+  background:linear-gradient(90deg,#e8d8ff,#f5eaff);
+  box-shadow:0 4px 14px rgba(180,140,255,0.4);
+  transition:.3s;
+}
+.btn-gradient:hover{
+  transform:translateY(-3px);
+  box-shadow:0 6px 18px rgba(180,140,255,0.6);
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Contact Me</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="container">
+  <div class="card">
+    <div class="row">
+      <div class="contact-item"><span class="icon">@</span> <a href="mailto:vaish8787k@gmail.com">vaish8787k@gmail.com</a></div>
+      <div class="contact-item"><span class="icon">📞</span> 8277289210</div>
+      <div class="contact-item"><span class="icon">L</span> <a href="https://www.linkedin.com/in/vaishnavi-kini-8672ab319/" target="_blank">LinkedIn Profile</a></div>
+      <div class="contact-item"><span class="icon">📍</span> Andar, Hebri</div>
+    </div>
+
+    <a class="btn-gradient" href="/mnt/data/Vaishnavi resume .pdf" download>Download Resume</a>
+  </div>
+</section>
+
+</body>
+</html>
